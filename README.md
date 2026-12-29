@@ -20,7 +20,7 @@ Základem je [Vendure](https://vendure.io), otevřený software, který je zdarm
 
 ## Spuštění
 
-Potřebný je účet na Rock8Cloud a AI s podporou konektorů (MCP). Stačí bezplatná verze Claude.
+Potřebný je účet na Rock8Cloud a AI, která podporuje konektory (MCP) a umí spouštět příkazy, například Claude. S bezplatnou verzí Claude zatím postup není vyzkoušený.
 
 1. Připojte k AI konektor Rock8Cloud: `https://app.rock8.cloud/mcp`
 2. Napište jí:
@@ -68,7 +68,7 @@ It is built on [Vendure](https://vendure.io), which is free and open source. Car
 
 ## Getting started
 
-You need a Rock8Cloud account and an AI that supports connectors (MCP). Free Claude is enough.
+You need a Rock8Cloud account and an AI that supports connectors (MCP) and can run commands, such as Claude. The steps have not been tried with free Claude yet.
 
 1. Connect your AI to Rock8Cloud: `https://app.rock8.cloud/mcp`
 2. Tell it:

@@ -21,7 +21,8 @@ Ask once at the start for the shop's name and for permission to create paid serv
 3. `create_repo_service`: `dockerfileLocation` `Dockerfile`, `containerPort` `8080`, `healthEndpoint` `/health`, `cpuMillis` 250, `memoryMib` 512.
    - Every shop has its own copy of this repository. Never point a shop at the template itself: a change there would redeploy the shop.
    - The user has their own copy on GitHub: pass its `repoUrl` and `branch` `master`.
-   - Otherwise leave out `repoUrl`, use `branch` `main`, and push a copy of this template with its history to `main` of the repository it creates. This needs a shell with git.
+   - Otherwise leave out `repoUrl`, use `branch` `main`, and push a copy of this template with its history to `main` of the repository it creates. This needs a shell with git and access to the repository's host.
+   - No shell, or the push is refused: do not work around it. Ask the user to open this template on GitHub, make their own copy (**Use this template**, or **Fork** when that button is missing), then check access with `check_github_connection` and pass the copy as `repoUrl`.
 4. `link_env_vars` into the shop service:
    - from Postgres: `HOST→DB_HOST`, `PORT→DB_PORT`, `NAME→DB_NAME`, `USER→DB_USER`, `PASSWORD→DB_PASSWORD`
    - from S3: `S3_ENDPOINT`, `S3_BUCKET`, `S3_REGION`, `S3_FORCE_PATH_STYLE`, `S3_ACCESS_KEY`, `S3_SECRET_KEY`, names unchanged
