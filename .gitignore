@@ -1,0 +1,8 @@
+node_modules/
+dist/
+data/
+.gql/
+.tanstack/
+.env*
+*.log
+.vendure/

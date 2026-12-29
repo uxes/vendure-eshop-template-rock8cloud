@@ -1,0 +1,162 @@
+{
+  "shop": {
+    "shopName": "Ateliér Nová",
+    "tagline": "Originály a tisky od šesti umělců",
+    "heroTitle": "Málo obrazů. Ale takové, co na stěně *vydrží*.",
+    "heroText": "Mám malý ateliér na Malé Straně. Vybírám obrazy, které bych si sama pověsila doma. Často jsou od autorů, které osobně znám.",
+    "featuredTitle": "Tři, které nepočkaly do víkendu",
+    "introTitle": "Jak to u nás chodí",
+    "introText": "Ateliér Nová jsou dvě místnosti na Malé Straně a šest umělců, které zastupuju. Nevybírám podle trendů, beru, co bych si pověsila doma, a myslím, že vy taky.\n\nNejlepší je vidět obraz naživo. Přijďte, kávu mám pořád. St–ne od 11 do 18, jinak po domluvě.",
+    "catalogTitle": "Galerie",
+    "catalogText": "Všechno, co teď visí v ateliéru a není prodáno. Klikněte na dílo a uvidíte detail, rozměry a cenu.",
+    "aboutTitle": "O ateliéru",
+    "aboutLead": "Jmenuju se Majda a do ateliéru Nová beru obrazy, které bych si sama pověsila doma.",
+    "aboutText": "Před čtyřmi lety jsem se rozhodla, že nechci prodávat obrazy po stovkách kusech. Ateliér Nová je takový malý katalog lidí, které znám osobně, většinou jména, která jinde neuslyšíte.\n\nKe každému originálu dodávám certifikát a v případě potřeby paspartu nebo rámeček po domluvě.\n\nA pokud si nejste jistí, jestli dílo do bytu sedne, zapůjčím vám ho na sedm dní zdarma. Vratíte-li, nic se neděje.",
+    "address": "Malá Strana 12, 118 00 Praha 1",
+    "hours": "st–ne, 11:00–18:00",
+    "phone": "+420 777 123 456",
+    "email": "ahoj@ateliernova.cz",
+    "bankAccount": "",
+    "notice": "Zkušební provoz: objednávky zatím nejsou závazné."
+  },
+  "deliveryPriceCzk": 150,
+  "codFeeCzk": 40,
+  "products": [
+    {
+      "name": "Tiché ráno",
+      "author": "Marie Nováková",
+      "technique": "Olej na plátně",
+      "kind": "Originál",
+      "description": "Malovala jsem to podle vzpomínky na prázdniny na Vysočině, takové ráno, kdy se venku nechodí. Okry a hnědou jsem vrstvila třikrát, než mi to sedlo. Podepsáno vpravo dole, certifikát dáváme ke každému originálu.",
+      "published": true,
+      "featured": true,
+      "variants": [
+        {
+          "label": "40 × 50 cm",
+          "price_czk": 14500,
+          "stock": 1
+        },
+        {
+          "label": "60 × 75 cm",
+          "price_czk": 14500,
+          "stock": 1
+        },
+        {
+          "label": "80 × 100 cm",
+          "price_czk": 14500,
+          "stock": 1
+        }
+      ]
+    },
+    {
+      "name": "Sluneční studie",
+      "author": "Tomáš Hora",
+      "technique": "Akryl na plátně",
+      "kind": "Originál",
+      "description": "Tomáš to maloval podle fotky z kuchyně, kde mu poledne dopadá na zeď. Akryl kladl ve vrstvách, takže na pohled i na dotek je to nerovné, a to záměrně. Vypadá nejlíp vprostřed prázdné stěny.",
+      "published": true,
+      "featured": true,
+      "variants": [
+        {
+          "label": "50 × 50 cm",
+          "price_czk": 9800,
+          "stock": 1
+        },
+        {
+          "label": "70 × 70 cm",
+          "price_czk": 9800,
+          "stock": 1
+        }
+      ]
+    },
+    {
+      "name": "Větrný den",
+      "author": "Klára Dubová",
+      "technique": "Gvaš na papíře",
+      "kind": "Originál",
+      "description": "Klára kreslila stromy u okna, když se vítr zvedl a rozházel jí celý skicák. Gvaš na ručním papíře, linka je křehká, takže dávejte pozor, kam ho pověsíte. Posíláme ho v pevné složce s paspartou.",
+      "published": true,
+      "featured": true,
+      "variants": [
+        {
+          "label": "30 × 40 cm",
+          "price_czk": 6200,
+          "stock": 1
+        },
+        {
+          "label": "50 × 70 cm",
+          "price_czk": 6200,
+          "stock": 1
+        }
+      ]
+    },
+    {
+      "name": "Tvar a iluze",
+      "author": "Jonáš Kryl",
+      "technique": "Sítotisk, edice 1/50",
+      "kind": "Tisk",
+      "description": "Jonáš si tiskne sám v ateliéru na Blanensku, kus za kusem. Je to edice 1/50, číslovaná a signovaná vpravo dole. Bez rámu, válcovaný v tubě. S rámem vám pomůžeme po domluvě.",
+      "published": true,
+      "featured": false,
+      "variants": [
+        {
+          "label": "50 × 70 cm",
+          "price_czk": 2900,
+          "stock": 1
+        },
+        {
+          "label": "70 × 100 cm",
+          "price_czk": 2900,
+          "stock": 1
+        }
+      ]
+    },
+    {
+      "name": "Domov",
+      "author": "Marie Nováková",
+      "technique": "Olej na plátně",
+      "kind": "Originál",
+      "description": "Kout Marieho bytu, kam dopoledne svítí slunce a nikdo tam nechodí. Malovala ho celé léto, klidně na ten samý kus plátna. Světlejší kus, hodí se spíš do ložnice než do chodby.",
+      "published": true,
+      "featured": false,
+      "variants": [
+        {
+          "label": "60 × 80 cm",
+          "price_czk": 17800,
+          "stock": 1
+        },
+        {
+          "label": "90 × 120 cm",
+          "price_czk": 17800,
+          "stock": 1
+        }
+      ]
+    },
+    {
+      "name": "Pole a nebe",
+      "author": "Eliška Vrbová",
+      "technique": "Olej na plátně",
+      "kind": "Originál",
+      "description": "Pole u obory za Humpolcem, fotené v červenci na mobil a pak malované celý podzim. Eliška dala horizont nízko, takže obraz zvedne i malou místnost. Slámová a hnědá snáší i špinavou stěnu.",
+      "published": true,
+      "featured": false,
+      "variants": [
+        {
+          "label": "40 × 60 cm",
+          "price_czk": 11500,
+          "stock": 1
+        },
+        {
+          "label": "60 × 90 cm",
+          "price_czk": 11500,
+          "stock": 1
+        },
+        {
+          "label": "100 × 150 cm",
+          "price_czk": 11500,
+          "stock": 1
+        }
+      ]
+    }
+  ]
+}
