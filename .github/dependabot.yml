@@ -1,0 +1,26 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule: { interval: weekly }
+    # Wait a week before taking a new release. Security updates are not delayed.
+    cooldown: { default-days: 7 }
+    groups:
+      vendure: { patterns: ['@vendure/*'] }
+      aws: { patterns: ['@aws-sdk/*'] }
+      other: { patterns: ['*'], exclude-patterns: ['@vendure/*', '@aws-sdk/*'], update-types: [minor, patch] }
+    # These follow Vendure, see docs/MAINTENANCE.md.
+    ignore:
+      - { dependency-name: graphql, update-types: ['version-update:semver-major'] }
+      - { dependency-name: typescript, update-types: ['version-update:semver-major'] }
+      - { dependency-name: vite, update-types: ['version-update:semver-major'] }
+      - { dependency-name: zod, update-types: ['version-update:semver-major'] }
+      - { dependency-name: '@types/node', update-types: ['version-update:semver-major'] }
+  - package-ecosystem: docker
+    directory: /
+    schedule: { interval: weekly }
+    ignore:
+      - { dependency-name: node, update-types: ['version-update:semver-major'] }
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: monthly }
